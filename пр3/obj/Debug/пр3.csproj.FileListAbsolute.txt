@@ -1,0 +1,8 @@
+C:\Users\rechk\source\repos\пр3\пр3\bin\Debug\пр3.exe.config
+C:\Users\rechk\source\repos\пр3\пр3\bin\Debug\пр3.exe
+C:\Users\rechk\source\repos\пр3\пр3\bin\Debug\пр3.pdb
+C:\Users\rechk\source\repos\пр3\пр3\obj\Debug\пр3.csproj.AssemblyReference.cache
+C:\Users\rechk\source\repos\пр3\пр3\obj\Debug\пр3.csproj.CoreCompileInputs.cache
+C:\Users\rechk\source\repos\пр3\пр3\obj\Debug\пр3.exe
+C:\Users\rechk\source\repos\пр3\пр3\obj\Debug\пр3.pdb
+C:\Users\rechk\source\repos\пр3\пр3\obj\Debug\пр3.exe.config
