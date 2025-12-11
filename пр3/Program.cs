@@ -25,6 +25,9 @@ namespace пр3
             Console.Write("разница:");
             Console.WriteLine(a-b);
 
+            Console.Write("Произведение:");
+            Console.WriteLine(a * b);
+
             Console.ReadKey();
         }
     }
