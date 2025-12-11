@@ -21,6 +21,10 @@ namespace пр3
             c = a + b;
             Console.Write("сумма:");
             Console.WriteLine(c);
+
+            Console.Write("разница:");
+            Console.WriteLine(a-b);
+
             Console.ReadKey();
         }
     }
